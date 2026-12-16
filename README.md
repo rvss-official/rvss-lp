@@ -102,6 +102,7 @@ https://rvss-official.github.io/rvss-lp/r/?c=（流入元コード）
 |---|---|---|
 | `instagram_dm` | インスタDM | Instagram のDM（初回） |
 | `instagram_dm_recall` | インスタDM（掘り起こし） | 反応がなかった人へのDM |
+| `instagram_dm_conf_closing` | インスタDM（カンファ申込者への入会案内） | カンファレンス（12/15）にDM経由で申し込んだ人へ、入会を案内するDM |
 | `instagram_bio` | インスタプロフィール | Instagram のプロフィール欄 |
 | `instagram_story` | インスタストーリー | ストーリーのリンクスタンプ |
 | `x_bio` | Xプロフィール | X のプロフィールのリンク欄 |
