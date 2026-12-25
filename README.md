@@ -2,7 +2,7 @@
 
 RVSS（Real Value Students）の新規参加者募集 LP。LP本体は `index.html` の1ファイル（CSS・JSも中に入っている）で、ほかに SNS 用の計測中継ページ `r/index.html` がある。
 
-- 公開URL：https://rvss-official.github.io/rvss-lp/
+- 公開URL：https://rvss.realvalue.inc/
 - リポジトリ：https://github.com/rvss-official/rvss-lp （GitHub Pages で公開）
 
 ---
@@ -95,7 +95,7 @@ GA4 の画面に出る名前（イベント名、ボタン位置名、セクシ�
 Instagram や X に貼る LINE 公式アカウントへのリンクは、LINE の URL を直接貼らずに `/r/` を経由させる。`/r/` は GA4 に「どこから来たか」を記録してから LINE を開く（スマホでは LINE アプリを直接起動する）。
 
 ```
-https://rvss-official.github.io/rvss-lp/r/?c=（流入元コード）
+https://rvss.realvalue.inc/r/?c=（流入元コード）
 ```
 
 | 流入元コード | GA4での表示名 | 使う場所 |
